@@ -1,1 +1,0 @@
-[1] J. A. Valencia Ortiz y A. M. Martínez-Graña, “Evaluation of flood exposure in anthropic environments applied to different areas in the region of Bucaramanga, Colombia”, Geomat., Nat. Hazards Risk, vol. 15, n.º 1, julio de 2024. Accedido el 24 de marzo de 2025. [En línea]. Disponible: https://doi.org/10.1080/19475705.2024.2375544
